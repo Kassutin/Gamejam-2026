@@ -12,3 +12,7 @@ Team & Roles
 - **Project Management & Leadership:** Coordinating tasks, scope, and communication within a one-week sprint.
 - **GDScript & Architecture:** Working with Godot's node-based object-oriented structure and writing clean GDScript (which shares a lot of readability and mental models with Python).
 - **Iterative Development:** Scoping down features so we had a complete, playable arcade loop by the deadline.
+
+## Try the game
+The game can be played in itch.io from this link 
+**https://okjalan12.itch.io/asteroids-gamejam-2026**
